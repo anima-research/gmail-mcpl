@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.antra.gmail-mcpl</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string><string>-lc</string>
+    <string>export PATH=/Users/YOU/.nvm/versions/node/v22.23.4/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin &amp;&amp; cd /Users/YOU/gmail-mcpl &amp;&amp; exec node dist/src/index.js --ws 7460 --host 127.0.0.1</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>15</integer>
+  <key>StandardOutPath</key><string>/Users/YOU/.config/gmail-mcpl/server.log</string>
+  <key>StandardErrorPath</key><string>/Users/YOU/.config/gmail-mcpl/server.log</string>
+</dict>
+</plist>

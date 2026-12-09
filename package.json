@@ -1,0 +1,33 @@
+{
+  "name": "@animalabs/gmail-mcpl",
+  "version": "0.2.0",
+  "description": "MCPL server for Gmail: several accounts, several agents, each agent with its own view (what is pushed, what wakes it, what it may do) per account.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "bin": {
+    "gmail-mcpl": "./dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@animalabs/mcpl-core": "^0.3.0",
+    "@anthropic-ai/sdk": "^1.10.0",
+    "html-to-text": "^9.0.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/html-to-text": "^9.0.4",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.12",
+    "tsx": "^4.7.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "private": true
+}
